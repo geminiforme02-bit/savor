@@ -1,0 +1,10 @@
+node_modules/
+temporary screenshots/
+*.log
+.DS_Store
+Thumbs.db
+
+# internal build notes / source assets (not part of the deliverable)
+CLAUDE (1).md
+SKILL (2).md
+*.mp4

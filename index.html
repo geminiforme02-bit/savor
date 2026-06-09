@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S&amp;Savor — Handcrafted Cakes & Desserts</title>
+  <meta name="description" content="S&Savor — handcrafted celebration cakes, cupcakes, desserts and pastries, made to order. Every cake assembled with care, worth savoring." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%8E%82%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- 1. Loader -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-brand">S<span>&amp;</span>Savor</div>
+      <div class="loader-track"><div id="loader-bar"></div></div>
+      <div id="loader-percent">0%</div>
+      <div class="loader-tag">Plating something sweet…</div>
+    </div>
+  </div>
+
+  <!-- 2. Fixed header -->
+  <header class="site-header">
+    <nav>
+      <a class="brand" href="#" data-target="0">S<span>&amp;</span>Savor</a>
+      <ul class="nav-links">
+        <li><a href="#" data-target="0">Home</a></li>
+        <li><a href="#" data-target="0.30">Services</a></li>
+        <li><a href="#" data-target="0.84">About</a></li>
+        <li><a href="#" data-target="0.99">Contact</a></li>
+      </ul>
+      <a class="nav-cta" href="https://www.instagram.com/snsavor/" target="_blank" rel="noopener">Order on Instagram</a>
+    </nav>
+  </header>
+
+  <!-- 3. Hero (standalone 100vh) -->
+  <section class="hero-standalone" id="hero">
+    <div class="hero-grain"></div>
+    <div class="hero-inner">
+      <span class="section-label hero-label">Artisan bakery · Made to order</span>
+      <h1 class="hero-heading">
+        <span class="word">Made</span>
+        <span class="word">to</span>
+        <span class="word">be</span>
+        <span class="word accent">savored.</span>
+      </h1>
+      <p class="hero-tagline">Handcrafted celebration cakes, cupcakes &amp; desserts — each one assembled with patience, and a little obsession over the details.</p>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll to watch it rise</span>
+      <span class="arrow">↓</span>
+    </div>
+  </section>
+
+  <!-- 4. Canvas (fixed, full viewport) -->
+  <div class="canvas-wrap">
+    <canvas id="canvas"></canvas>
+    <div class="canvas-warm"></div>
+  </div>
+
+  <!-- 5. Dark overlay -->
+  <div id="dark-overlay"></div>
+
+  <!-- 6. Marquee -->
+  <div class="marquee-wrap" data-scroll-speed="-22">
+    <div class="marquee-text">Freshly baked&nbsp;·&nbsp;Handcrafted daily&nbsp;·&nbsp;Made to order&nbsp;·&nbsp;Worth savoring&nbsp;·&nbsp;Freshly baked&nbsp;·&nbsp;Handcrafted daily&nbsp;·&nbsp;Made to order&nbsp;·&nbsp;Worth savoring&nbsp;·&nbsp;</div>
+  </div>
+
+  <!-- 7. Scroll container -->
+  <div id="scroll-container">
+
+    <!-- Intro statement -->
+    <section class="scroll-section section-content align-left"
+             data-enter="5" data-leave="18" data-animation="slide-left">
+      <div class="section-inner">
+        <span class="section-label">001 / The philosophy</span>
+        <h2 class="section-heading">From nothing,<br>something worth&nbsp;savoring.</h2>
+        <p class="section-body">Every S&amp;Savor cake begins as a blank canvas — layer by layer, crumb by crumb, built up by hand until it becomes the centrepiece of your moment.</p>
+      </div>
+    </section>
+
+    <!-- Service 1: Custom celebration cakes -->
+    <section class="scroll-section section-content align-right"
+             data-enter="20" data-leave="33" data-animation="slide-right">
+      <div class="section-inner">
+        <span class="section-label">002 / Services</span>
+        <h2 class="section-heading">Custom celebration cakes</h2>
+        <p class="section-body">Birthdays, weddings, anniversaries — bespoke tiered cakes designed around your story, your flavours and your palette. Fresh florals optional, showstopping by default.</p>
+        <ul class="feature-list">
+          <li>Wedding &amp; tiered cakes</li>
+          <li>Birthday &amp; celebration cakes</li>
+          <li>Themed &amp; sculpted designs</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Service 2: Cupcakes & desserts -->
+    <section class="scroll-section section-content align-left"
+             data-enter="34" data-leave="45" data-animation="fade-up">
+      <div class="section-inner">
+        <span class="section-label">003 / Services</span>
+        <h2 class="section-heading">Cupcakes &amp; desserts</h2>
+        <p class="section-body">Little luxuries for everyday cravings — cupcakes, brownies, cookies and curated dessert boxes, perfect for gifting or treating yourself.</p>
+        <ul class="feature-list">
+          <li>Cupcakes &amp; cake jars</li>
+          <li>Brownies &amp; cookies</li>
+          <li>Dessert boxes &amp; hampers</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Stats (dark overlay) -->
+    <section class="scroll-section section-stats"
+             data-enter="46" data-leave="60" data-animation="stagger-up">
+      <div class="stats-head">
+        <span class="section-label light">Why people keep coming back</span>
+      </div>
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-number" data-value="100" data-decimals="0">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Made by hand, to order</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="24" data-decimals="0">0</span><span class="stat-suffix">h</span>
+          <span class="stat-label">Baked fresh before pickup</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="50" data-decimals="0">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Flavours &amp; combinations</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="5" data-decimals="1">0</span><span class="stat-suffix">★</span>
+          <span class="stat-label">Loved by every guest</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service 3: Pastries & breads -->
+    <section class="scroll-section section-content align-left"
+             data-enter="61" data-leave="71" data-animation="clip-reveal">
+      <div class="section-inner">
+        <span class="section-label">004 / Services</span>
+        <h2 class="section-heading">Pastries &amp; breads</h2>
+        <p class="section-body">Buttery viennoiserie and slow-proofed loaves — croissants, artisan breads and flaky bakes that fill the room with the smell of morning.</p>
+        <ul class="feature-list">
+          <li>Croissants &amp; viennoiserie</li>
+          <li>Artisan sourdough &amp; loaves</li>
+          <li>Seasonal sweet pastries</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Service 4: Custom orders & catering -->
+    <section class="scroll-section section-content align-right"
+             data-enter="72" data-leave="82" data-animation="scale-up">
+      <div class="section-inner">
+        <span class="section-label">005 / Services</span>
+        <h2 class="section-heading">Custom orders &amp; catering</h2>
+        <p class="section-body">From dessert tables to corporate gifting and bulk event orders — tell us the occasion and we'll build a sweet spread that fits the room and the budget.</p>
+        <ul class="feature-list">
+          <li>Event &amp; party dessert tables</li>
+          <li>Corporate &amp; bulk gifting</li>
+          <li>Bespoke seasonal menus</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="scroll-section section-content align-left"
+             data-enter="83" data-leave="92" data-animation="slide-left">
+      <div class="section-inner">
+        <span class="section-label">006 / About</span>
+        <h2 class="section-heading">A small kitchen<br>with big standards.</h2>
+        <p class="section-body">S&amp;Savor is a home for handcrafted baking — where everything is made fresh, in small batches, with good butter and zero shortcuts. We believe a cake should taste as considered as it looks, and that the best ones are the ones made just for you.</p>
+        <p class="section-note">Made fresh · Small batch · Always to order</p>
+      </div>
+    </section>
+
+    <!-- Contact / CTA (persists) -->
+    <section class="scroll-section section-cta align-right"
+             data-enter="93" data-leave="100" data-animation="rotate-in" data-persist="true">
+      <div class="section-inner">
+        <span class="section-label">007 / Let's bake</span>
+        <h2 class="section-heading cta-heading">Ready to order<br>something sweet?</h2>
+        <p class="section-body">Slide into our DMs with your date, flavour and idea — we'll take care of the rest.</p>
+        <a class="cta-button" href="https://www.instagram.com/snsavor/" target="_blank" rel="noopener">
+          <span class="cta-ic">◎</span> Order via Instagram&nbsp;DM
+        </a>
+        <ul class="contact-list">
+          <!-- TODO (client): replace placeholder phone & email with real details when available -->
+          <li><span class="contact-key">Instagram</span><a href="https://www.instagram.com/snsavor/" target="_blank" rel="noopener">@snsavor</a></li>
+          <li><span class="contact-key">Phone</span><a href="tel:+15550000000">+1 (555) 000-0000</a></li>
+          <li><span class="contact-key">Email</span><a href="mailto:hello@snsavor.com">hello@snsavor.com</a></li>
+        </ul>
+        <p class="cta-fineprint">Placeholder phone &amp; email — share your real details and we'll drop them in.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> S&amp;Savor · Handcrafted with love</span>
+    <a href="https://www.instagram.com/snsavor/" target="_blank" rel="noopener">@snsavor</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
